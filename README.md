@@ -6,7 +6,7 @@
 <p align="center"><b><a href="https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/raw/main/MentorAi.apk">⬇ Download the APK</a></b></p>
 <p align="center"><sub>Android 8.0 or newer · about 25 MB · works offline · updates itself</sub></p>
 
-Mentor.ai is an offline study companion for Indian students, built for budget Android phones and for students with disabilities. It has Class 10 Maths and Hindi now.
+Mentor.ai is an offline study companion for Indian students, built for budget Android phones and for students with disabilities. It has every Class 10 subject now: Maths, Science, Social Science, Hindi and English (127 chapters).
 
 ## Install
 
