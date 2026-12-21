@@ -1,10 +1,10 @@
 {
-  "versionCode": 511073,
-  "versionName": "2026.12.22.0323",
+  "versionCode": 511079,
+  "versionName": "2026.12.22.0329",
   "released": "2026-12-22",
-  "apk": "MentorAi.apk?v=511073",
-  "size": 26097445,
-  "sha256": "a58b7793be18862ade7ac3c4aac10d456ec1487a4c97c183c499e9dd591e9c41",
+  "apk": "MentorAi.apk?v=511079",
+  "size": 26236462,
+  "sha256": "5fc62f21194017e016b959b4e31633c969fd750ec7e6b700010130c05bec667e",
   "minSdk": 26,
   "notes": {
     "en": "Improvements and new study material.",
