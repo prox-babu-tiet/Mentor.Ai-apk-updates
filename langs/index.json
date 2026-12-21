@@ -1,0 +1,26 @@
+{
+ "packs": [
+  {
+   "format": 1,
+   "lang": "kn",
+   "name": "Kannada",
+   "native": "ಕನ್ನಡ",
+   "version": 1,
+   "chapters": 4,
+   "size": 55263,
+   "sha256": "f6f7dcc7504baf982b7cc0a38843841a14dd2b4d67c7f1e88719fcb3e68e3959",
+   "file": "kn.zip"
+  },
+  {
+   "format": 1,
+   "lang": "pa",
+   "name": "Punjabi",
+   "native": "ਪੰਜਾਬੀ",
+   "version": 1,
+   "chapters": 4,
+   "size": 54994,
+   "sha256": "551b7e9ef3ec2717622609f455d97d05018dbeda46b5a82554903f8269a4495f",
+   "file": "pa.zip"
+  }
+ ]
+}
