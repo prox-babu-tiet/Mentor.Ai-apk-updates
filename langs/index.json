@@ -5,10 +5,10 @@
    "lang": "kn",
    "name": "Kannada",
    "native": "ಕನ್ನಡ",
-   "version": 2,
+   "version": 3,
    "chapters": 4,
-   "size": 59281,
-   "sha256": "ec62b649abb3c0d2fadff914278c227c45929ce73c559db2fadf9b9352beebe4",
+   "size": 62794,
+   "sha256": "8ce7dac5120aede7e43a1936e8c723ef0531805ab6a2a6a5943200ad71fd8252",
    "file": "kn.zip"
   },
   {
@@ -16,10 +16,10 @@
    "lang": "pa",
    "name": "Punjabi",
    "native": "ਪੰਜਾਬੀ",
-   "version": 2,
+   "version": 3,
    "chapters": 4,
-   "size": 58990,
-   "sha256": "771c066fbbd29004b025b45f6609b8691801b50603666f42472bd97972630420",
+   "size": 62460,
+   "sha256": "bf563808a7e3fc8236e4ca386c5e58a123019fe6813414dfb2a9379b1782d93f",
    "file": "pa.zip"
   }
  ]
