@@ -1,10 +1,10 @@
 {
-  "versionCode": 512598,
-  "versionName": "2026.12.23.0448",
+  "versionCode": 512617,
+  "versionName": "2026.12.23.0507",
   "released": "2026-12-23",
-  "apk": "MentorAi.apk?v=512598",
-  "size": 27916823,
-  "sha256": "ba87a7dbf620e1474647d6e053e9dd95b9ddfab1e79cd641cc1da26c0e1552a6",
+  "apk": "MentorAi.apk?v=512617",
+  "size": 27916911,
+  "sha256": "b697941260e3ed577a8be9be6d08e3c72d556400aee2219de8cc6160f7fec5ee",
   "minSdk": 26,
   "notes": {
     "en": "A whole new look: every chapter is now a route drawn like a metro map, chosen for you by Pathfinder, a small AI on your phone. Doubts got much better: the right notes at once, in whichever letters you type (refraction or रिफ्रैक्शन), follow-ups like \"why?\" or \"in Hindi\", and a new brain, Steady. Plus 9 more Class 11 Maths chapters. Fixed: a sum like \"tan 30 = ?\" could get the answer of another sum.",
