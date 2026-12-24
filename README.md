@@ -1,11 +1,11 @@
 # Mentor.ai
 
 <p align="center">
-  <a href="https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/raw/main/MentorAi.apk"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white" height="48"></a>
+  <a href="https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/latest/download/MentorAi.apk"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white" height="48"></a>
 </p>
-<p align="center"><b><a href="https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/raw/main/MentorAi.apk">⬇ Download the APK</a></b></p>
-<p align="center"><b>Newest version: 2026.12.24.1233</b>, 24 December 2026</p>
-<p align="center"><sub>Android 8.0 or newer · 28 MB · works offline · updates itself</sub></p>
+<p align="center"><b><a href="https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/latest/download/MentorAi.apk">⬇ Download the APK</a></b></p>
+<p align="center"><b>Newest version: 2026.12.24.1254</b>, 24 December 2026</p>
+<p align="center"><sub>Android 8.0 or newer · 29 MB · works offline · updates itself</sub></p>
 
 Mentor.ai is an offline study companion for Indian students, built for budget Android phones and for students with disabilities. The app is in English, Hindi, Punjabi and Kannada. It has 142 chapters:
 
@@ -31,7 +31,7 @@ From then on the app updates itself. When a new version is out, the **Today** pa
 
 This repo holds only the app's releases:
 
-- `MentorAi.apk`: the newest version.
+- `MentorAi.apk`: the app. The download link above always gives the newest version.
 - `update.json`: its version number, size, SHA-256 and what is new. The app reads this file to see whether there is something newer. It sends nothing about the student.
 - `langs/`: the app's language packs. The app can load newer ones from here without a new version.
 
