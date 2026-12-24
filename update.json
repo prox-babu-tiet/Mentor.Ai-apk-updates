@@ -1,10 +1,10 @@
 {
-  "versionCode": 515026,
-  "versionName": "2026.12.24.2116",
+  "versionCode": 515038,
+  "versionName": "2026.12.24.2128",
   "released": "2026-12-24",
-  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.24.2116/MentorAi.apk",
-  "size": 59881262,
-  "sha256": "b2db174da7b3a38cf34566285337924b14969636b9b70ab97713c105d02739c3",
+  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.24.2128/MentorAi.apk",
+  "size": 59929338,
+  "sha256": "55f47361e086bd38c184673b20ea6f5de8a32094d85d2fbba9936cde95ea2b3e",
   "minSdk": 26,
   "notes": {
     "en": "Mentor has its own small AI now, made by us and inside the app: nothing to download, no internet needed, and it runs on phones with 2 GB of memory. It understands what you tell it about your day, also in words it has never seen, and finds the reply that fits, in English, Hindi, Punjabi, or Hindi typed in English letters. When you answer its question, like \"Batting or bowling?\", the chat goes on. Where no reply is written yet, it sees whether you are proud, worried or just had bad luck, and answers in that spirit. Every reply is one that we wrote; the AI only chooses. Also fixed: \"mere chhote bhai\" (my little brother) got a warning that had nothing to do with it. With the AI inside, the app is about 60 MB now. The more than 3,600 facts are in Kannada now too.",
