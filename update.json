@@ -1,10 +1,10 @@
 {
-  "versionCode": 516198,
-  "versionName": "2026.12.25.1648",
+  "versionCode": 516206,
+  "versionName": "2026.12.25.1656",
   "released": "2026-12-25",
-  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.25.1648/MentorAi.apk",
-  "size": 60398346,
-  "sha256": "114e7c0ab85a55a661d50f0682f873ae8ed81fe8074ad9671b7093a19e534836",
+  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.25.1656/MentorAi.apk",
+  "size": 60746868,
+  "sha256": "4603caae41541b42fffca785f568b3747d53c58f7bdc6fe7904254aaaabcab6f",
   "minSdk": 26,
   "notes": {
     "en": "Chatting with Mentor fits better now. It has its own reply for many more things you may write, such as \"thanks, that helps\", \"wish me luck\", \"I can't see the blackboard\" or \"glasses are expensive\". It talks about 53 more everyday topics, from festivals to handwriting. If you write Hindi in English letters, advice, first aid and helplines come that way too. Mentor is now the big round button in the middle of the bar. Your chats with Mentor are kept there, in folders by subject: open any of them again, or start a new one. Ask \"take me to Triangles\" and Mentor answers with a link that opens the chapter. In a test, tap \"Doubt about this question?\" and ask Mentor while the test waits for you. When you finish a chapter, Mentor asks whether any doubts are left. Your chats stay on this phone only, and Me > \"Delete all my chats with Mentor\" removes them. A chat in which Mentor gave a helpline number is never kept, and such chats kept before are removed. If you write that life feels too heavy, Mentor now understands it in many more words and gives you people to call. It also knows who helps when somebody is hit, at home, at school or next door, and what you can do when you may have to leave school. Mentor also has its own small AI now, made by us and inside the app: nothing to download, no internet needed, and it runs on phones with 2 GB of memory. Every reply is one that we wrote; the AI only chooses. The app is about 60 MB now. In a test, Mentor now gives hints, not the answer, until you check your answer; then it explains in full. \"What's new\" now shows before you install an update, and once on Today after it. A chapter opened from a Mentor link no longer moves Today's route, and an old chat you only read again keeps its place in the list.",
