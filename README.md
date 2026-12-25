@@ -4,10 +4,10 @@
   <a href="https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/latest/download/MentorAi.apk"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white" height="48"></a>
 </p>
 <p align="center"><b><a href="https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/latest/download/MentorAi.apk">⬇ Download the APK</a></b></p>
-<p align="center"><b>Newest version: 2026.12.24.2128</b>, 24 December 2026</p>
+<p align="center"><b>Newest version: 2026.12.25.1648</b>, 25 December 2026</p>
 <p align="center"><sub>Android 8.0 or newer · 60 MB · works offline · updates itself</sub></p>
 
-Mentor.ai is an offline study companion for Indian students, built for budget Android phones and for students with disabilities. The app is in English, Hindi, Punjabi and Kannada. It has 142 chapters:
+Mentor.ai is an offline study companion for Indian students, built for cheap Android phones and for students with disabilities. It needs no account and works without internet. The app is in English, Hindi, Punjabi and Kannada. It has 142 chapters:
 
 - **Class 10:** Maths (14), Science (13), Social Science (22), Hindi (43), English (35)
 - **Class 11:** Maths (14)
@@ -15,7 +15,17 @@ Mentor.ai is an offline study companion for Indian students, built for budget An
 
 Lessons are in English and Hindi. Some are also in other languages: Kannada (4), Punjabi (4).
 
-Doubts are answered at once from the app's own notes and more than 3,600 facts it knows by heart. An offline AI, which students can add inside the app (0.34 GB for the smallest), explains them.
+## What it does
+
+- **A route for every chapter.** Our own small AI plans what to read, practise and test next, and draws it as a map.
+- **Mentor**, the round button in the middle. Ask a doubt, chat about your day, or say "take me to Triangles". Mentor answers at once from the app's own notes, more than 3,600 facts and hundreds of replies written beforehand.
+- **Doubts where they come up**: beside a test question and at the end of a chapter.
+- **Made to fit each student.** Voice control and read aloud, larger text, easy reading, one small step at a time, a calm screen: the app asks once what makes studying hard and sets itself up.
+- **An AI that explains more**, if you want one. It is an extra download inside the app (0.34 GB for the smallest) and works offline too. It can be wrong, so the app's own notes come first.
+
+Your progress and chats stay on your phone.
+
+The lessons and replies were written with AI and are still being checked, so go by your textbook and your teacher where they differ. Mentor is not a helpline: if you are in danger or feel very low, talk to an adult you trust, or call 1098 (Child Helpline), 14416 (Tele-MANAS) or 112.
 
 ## Install
 
