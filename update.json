@@ -1,13 +1,13 @@
 {
-  "versionCode": 517813,
-  "versionName": "2026.12.26.1943",
+  "versionCode": 518003,
+  "versionName": "2026.12.26.2253",
   "released": "2026-12-26",
-  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.26.1943/MentorAi.apk",
-  "size": 64899303,
-  "sha256": "36a33a9805b0875da6ea4008cc99653efcd826100ef7baa7f2031b33d7b0ed64",
+  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.26.2253/MentorAi.apk",
+  "size": 94834959,
+  "sha256": "c815d00ce428fa49ac5a06cc2d27189107a5a3b5a2aefd0ee5c76441ac2a703f",
   "minSdk": 26,
   "notes": {
-    "en": "Mentor can now draw: ask \"draw the water cycle\" and it makes a picture for you in a few seconds. Its explainer videos get real pictures too. Drawing needs the internet, and sends only what you asked it to draw. Each phone can make 10 pictures a day.",
-    "hi": "Mentor अब चित्र बना सकता है: पूछें \"जल चक्र का चित्र बनाओ\" और यह कुछ ही सेकंड में आपके लिए चित्र बना देता है। इसके वीडियो में भी अब असली चित्र आते हैं। चित्र बनाने के लिए इंटरनेट चाहिए, और यह सिर्फ़ वही भेजता है जो आपने बनाने को कहा। हर फ़ोन दिन में 10 चित्र बना सकता है।"
+    "en": "Mentor and Mentor Pro are much smaller, with the same answers: Mentor takes half the space on your phone. If you have one, get the smaller file under Me, Offline AI. You can also speak your question now: press the microphone. Mentor can listen and read aloud in Hindi and English with a voice of its own, without internet.",
+    "hi": "Mentor और Mentor Pro अब बहुत छोटे हैं, जवाब वही हैं: Mentor फ़ोन में आधी जगह लेता है। अगर आपके पास इनमें से कोई है, तो 'मैं' में ऑफ़लाइन AI से छोटी फ़ाइल लें। अब आप सवाल बोलकर भी पूछ सकते हैं: माइक्रोफ़ोन दबाएँ। Mentor हिंदी और अंग्रेज़ी में बिना इंटरनेट सुनता है और अपनी आवाज़ में पढ़कर सुनाता है।"
 }
 }
