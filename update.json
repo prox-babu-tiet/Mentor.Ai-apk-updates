@@ -1,13 +1,13 @@
 {
-  "versionCode": 517409,
-  "versionName": "2026.12.26.1259",
+  "versionCode": 517813,
+  "versionName": "2026.12.26.1943",
   "released": "2026-12-26",
-  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.26.1259/MentorAi.apk",
-  "size": 64897983,
-  "sha256": "4c3b001585c24eba38b3e94c6f3885f7f12f371ea5ff985906a276acf3124b39",
+  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.26.1943/MentorAi.apk",
+  "size": 64899303,
+  "sha256": "36a33a9805b0875da6ea4008cc99653efcd826100ef7baa7f2031b33d7b0ed64",
   "minSdk": 26,
   "notes": {
-    "en": "Mentor can now look at a photo: take one of a question or a diagram and ask about it, without internet, with the Mentor or Mentor Pro brain. It can also write practice questions, summaries, stories and poems from your notes, and make short explainer videos that it reads aloud. Ask \"make 5 questions on Triangles\" or \"make a video on photosynthesis\".",
-    "hi": "Mentor अब फ़ोटो देख सकता है: किसी सवाल या चित्र की फ़ोटो लेकर उसके बारे में पूछें, बिना इंटरनेट, Mentor या Mentor Pro दिमाग के साथ। यह आपके नोट्स से अभ्यास के सवाल, सारांश, कहानियाँ और कविताएँ भी लिख सकता है, और छोटे वीडियो बना सकता है जिन्हें यह पढ़कर सुनाता है। पूछें \"त्रिभुज पर 5 सवाल बनाओ\" या \"प्रकाश संश्लेषण पर वीडियो बनाओ\"।"
+    "en": "Mentor can now draw: ask \"draw the water cycle\" and it makes a picture for you in a few seconds. Its explainer videos get real pictures too. Drawing needs the internet, and sends only what you asked it to draw. Each phone can make 10 pictures a day.",
+    "hi": "Mentor अब चित्र बना सकता है: पूछें \"जल चक्र का चित्र बनाओ\" और यह कुछ ही सेकंड में आपके लिए चित्र बना देता है। इसके वीडियो में भी अब असली चित्र आते हैं। चित्र बनाने के लिए इंटरनेट चाहिए, और यह सिर्फ़ वही भेजता है जो आपने बनाने को कहा। हर फ़ोन दिन में 10 चित्र बना सकता है।"
 }
 }
