@@ -1,15 +1,15 @@
 {
-  "versionCode": 518932,
-  "versionName": "2026.12.27.1422",
+  "versionCode": 519445,
+  "versionName": "2026.12.27.2255",
   "released": "2026-12-27",
-  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.27.1422/MentorAi.apk",
-  "size": 97013399,
-  "sha256": "b5973232158497a7c0b2e932ab586d6c2c12757c44a45d97184c03c9aeb4eab0",
+  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.27.2255/MentorAi.apk",
+  "size": 97065799,
+  "sha256": "20a8b25c82b0f905107391c0157d6f75056062515aacade09ea643748f444acf",
   "minSdk": 26,
   "notes": {
-    "en": "Class 11 is complete: Humanities now has History, Geography, Political Science, Sociology and Psychology, 63 new chapters with notes, tests and flashcards. Class 12 begins too, with all of Maths and the first two Physics chapters.",
-    "hi": "कक्षा 11 पूरी है: मानविकी में अब इतिहास, भूगोल, राजनीति विज्ञान, समाजशास्त्र और मनोविज्ञान हैं, 63 नए अध्याय, नोट्स, टेस्ट और फ़्लैशकार्ड के साथ। कक्षा 12 भी शुरू हो गई है: पूरा गणित और भौतिकी के पहले दो अध्याय।",
-    "pa": "ਜਮਾਤ 11 ਪੂਰੀ ਹੈ: ਆਰਟਸ ਵਿੱਚ ਹੁਣ ਇਤਿਹਾਸ, ਭੂਗੋਲ, ਰਾਜਨੀਤੀ ਵਿਗਿਆਨ, ਸਮਾਜ ਵਿਗਿਆਨ ਅਤੇ ਮਨੋਵਿਗਿਆਨ ਹਨ, 63 ਨਵੇਂ ਪਾਠ, ਨੋਟਸ, ਟੈਸਟ ਅਤੇ ਫਲੈਸ਼ਕਾਰਡਾਂ ਨਾਲ। ਜਮਾਤ 12 ਵੀ ਸ਼ੁਰੂ ਹੋ ਗਈ ਹੈ: ਪੂਰਾ ਗਣਿਤ ਅਤੇ ਭੌਤਿਕ ਵਿਗਿਆਨ ਦੇ ਪਹਿਲੇ ਦੋ ਪਾਠ।",
-    "kn": "11ನೇ ತರಗತಿ ಪೂರ್ಣವಾಗಿದೆ: ಮಾನವಿಕದಲ್ಲಿ ಈಗ ಇತಿಹಾಸ, ಭೂಗೋಳ, ರಾಜ್ಯಶಾಸ್ತ್ರ, ಸಮಾಜಶಾಸ್ತ್ರ ಮತ್ತು ಮನೋವಿಜ್ಞಾನ ಇವೆ, 63 ಹೊಸ ಅಧ್ಯಾಯಗಳು, ಟಿಪ್ಪಣಿ, ಪರೀಕ್ಷೆ ಮತ್ತು ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್‌ಗಳೊಂದಿಗೆ. 12ನೇ ತರಗತಿಯೂ ಆರಂಭ: ಪೂರ್ಣ ಗಣಿತ ಮತ್ತು ಭೌತಶಾಸ್ತ್ರದ ಮೊದಲ ಎರಡು ಅಧ್ಯಾಯಗಳು."
+    "en": "Improvements and new study material.",
+    "hi": "सुधार और नई अध्ययन सामग्री।",
+    "pa": "ਸੁਧਾਰ ਅਤੇ ਨਵੀਂ ਪੜ੍ਹਾਈ ਸਮੱਗਰੀ।",
+    "kn": "ಸುಧಾರಣೆಗಳು ಮತ್ತು ಹೊಸ ಅಧ್ಯಯನ ಸಾಮಗ್ರಿ."
 }
 }
