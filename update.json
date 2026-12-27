@@ -1,10 +1,10 @@
 {
-  "versionCode": 519445,
-  "versionName": "2026.12.27.2255",
+  "versionCode": 519489,
+  "versionName": "2026.12.27.2339",
   "released": "2026-12-27",
-  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.27.2255/MentorAi.apk",
-  "size": 97065799,
-  "sha256": "20a8b25c82b0f905107391c0157d6f75056062515aacade09ea643748f444acf",
+  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.27.2339/MentorAi.apk",
+  "size": 97109808,
+  "sha256": "4b0c9e7d9b63f91c29db01e18f7cd929c3e65c49b424e3a9581ae5f2c73ca5be",
   "minSdk": 26,
   "notes": {
     "en": "Improvements and new study material.",
