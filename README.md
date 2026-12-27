@@ -4,20 +4,20 @@
   <a href="https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/latest/download/MentorAi.apk"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white" height="48"></a>
 </p>
 <p align="center"><b><a href="https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/latest/download/MentorAi.apk">⬇ Download the APK</a></b></p>
-<p align="center"><b>Newest version: 2026.12.27.0940</b>, 27 December 2026</p>
-<p align="center"><sub>Android 8.0 or newer · 95 MB · works offline · updates itself</sub></p>
+<p align="center"><b>Newest version: 2026.12.27.1422</b>, 27 December 2026</p>
+<p align="center"><sub>Android 8.0 or newer · 97 MB · works offline · updates itself</sub></p>
 
-Mentor.ai is an offline study companion for Indian students, built for cheap Android phones and for students with disabilities. It needs no account and works without internet. The app is in English, Hindi, Punjabi and Kannada. It has 577 chapters:
+Mentor.ai is an offline study companion for Indian students, built for cheap Android phones and for students with disabilities. It needs no account and works without internet. The app is in English, Hindi, Punjabi and Kannada. It has 654 chapters:
 
 - **Class 6:** Maths (10), Science (12), Social Science (14), Hindi (22), English (23)
 - **Class 7:** Maths (15), Science (12), Social Science (20), Hindi (19), English (22)
 - **Class 8:** Maths (14), Science (13), Social Science (15), Hindi (19), English (22)
 - **Class 9:** Maths (14), Science (13), Social Science (15), Hindi (21), English (23)
 - **Class 10:** Maths (14), Science (13), Social Science (22), Hindi (43), English (35)
-- **Class 11:** Maths (14), English (22), Biology (19), Accountancy (9), Business (11), Economics (13), Physics (14), Chemistry (9)
-- **Class 12:** Maths (1)
+- **Class 11:** Maths (14), English (22), Politics (18), Biology (19), Accountancy (9), Business (11), Sociology (10), Geography (20), Economics (13), Physics (14), Chemistry (9), Psychology (8), History (7)
+- **Class 12:** Maths (13), Physics (2)
 
-Lessons are in English and Hindi. Some are also in other languages: Kannada (260), Punjabi (260).
+Lessons are in English and Hindi. Some are also in other languages: Kannada (338), Punjabi (338).
 
 ## What it does
 

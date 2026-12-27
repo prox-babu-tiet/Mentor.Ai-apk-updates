@@ -1,15 +1,15 @@
 {
-  "versionCode": 518650,
-  "versionName": "2026.12.27.0940",
+  "versionCode": 518932,
+  "versionName": "2026.12.27.1422",
   "released": "2026-12-27",
-  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.27.0940/MentorAi.apk",
-  "size": 95481272,
-  "sha256": "16f76e994e4eb3ae326e8165d3ee3c7bf5da2b7ede9a0f703af9977508db6e54",
+  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.27.1422/MentorAi.apk",
+  "size": 97013399,
+  "sha256": "b5973232158497a7c0b2e932ab586d6c2c12757c44a45d97184c03c9aeb4eab0",
   "minSdk": 26,
   "notes": {
-    "en": "Class 11 Commerce is complete: Accountancy, Business Studies and Economics, 33 new chapters with notes, tests and flashcards. Economics is there for Humanities students too.",
-    "hi": "कक्षा 11 कॉमर्स पूरी है: लेखाशास्त्र, व्यवसाय अध्ययन और अर्थशास्त्र के 33 नए अध्याय, नोट्स, टेस्ट और फ़्लैशकार्ड के साथ। अर्थशास्त्र मानविकी के छात्रों के लिए भी है।",
-    "pa": "ਜਮਾਤ 11 ਕਾਮਰਸ ਪੂਰੀ ਹੈ: ਲੇਖਾ ਸ਼ਾਸਤਰ, ਵਪਾਰ ਅਧਿਐਨ ਅਤੇ ਅਰਥ ਸ਼ਾਸਤਰ ਦੇ 33 ਨਵੇਂ ਪਾਠ, ਨੋਟਸ, ਟੈਸਟ ਅਤੇ ਫਲੈਸ਼ਕਾਰਡਾਂ ਨਾਲ। ਅਰਥ ਸ਼ਾਸਤਰ ਆਰਟਸ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਵੀ ਹੈ।",
-    "kn": "11ನೇ ತರಗತಿ ವಾಣಿಜ್ಯ ಪೂರ್ಣವಾಗಿದೆ: ಲೆಕ್ಕಶಾಸ್ತ್ರ, ವ್ಯವಹಾರ ಅಧ್ಯಯನ ಮತ್ತು ಅರ್ಥಶಾಸ್ತ್ರದ 33 ಹೊಸ ಅಧ್ಯಾಯಗಳು, ಟಿಪ್ಪಣಿ, ಪರೀಕ್ಷೆ ಮತ್ತು ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್‌ಗಳೊಂದಿಗೆ. ಅರ್ಥಶಾಸ್ತ್ರ ಮಾನವಿಕ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೂ ಇದೆ."
+    "en": "Class 11 is complete: Humanities now has History, Geography, Political Science, Sociology and Psychology, 63 new chapters with notes, tests and flashcards. Class 12 begins too, with all of Maths and the first two Physics chapters.",
+    "hi": "कक्षा 11 पूरी है: मानविकी में अब इतिहास, भूगोल, राजनीति विज्ञान, समाजशास्त्र और मनोविज्ञान हैं, 63 नए अध्याय, नोट्स, टेस्ट और फ़्लैशकार्ड के साथ। कक्षा 12 भी शुरू हो गई है: पूरा गणित और भौतिकी के पहले दो अध्याय।",
+    "pa": "ਜਮਾਤ 11 ਪੂਰੀ ਹੈ: ਆਰਟਸ ਵਿੱਚ ਹੁਣ ਇਤਿਹਾਸ, ਭੂਗੋਲ, ਰਾਜਨੀਤੀ ਵਿਗਿਆਨ, ਸਮਾਜ ਵਿਗਿਆਨ ਅਤੇ ਮਨੋਵਿਗਿਆਨ ਹਨ, 63 ਨਵੇਂ ਪਾਠ, ਨੋਟਸ, ਟੈਸਟ ਅਤੇ ਫਲੈਸ਼ਕਾਰਡਾਂ ਨਾਲ। ਜਮਾਤ 12 ਵੀ ਸ਼ੁਰੂ ਹੋ ਗਈ ਹੈ: ਪੂਰਾ ਗਣਿਤ ਅਤੇ ਭੌਤਿਕ ਵਿਗਿਆਨ ਦੇ ਪਹਿਲੇ ਦੋ ਪਾਠ।",
+    "kn": "11ನೇ ತರಗತಿ ಪೂರ್ಣವಾಗಿದೆ: ಮಾನವಿಕದಲ್ಲಿ ಈಗ ಇತಿಹಾಸ, ಭೂಗೋಳ, ರಾಜ್ಯಶಾಸ್ತ್ರ, ಸಮಾಜಶಾಸ್ತ್ರ ಮತ್ತು ಮನೋವಿಜ್ಞಾನ ಇವೆ, 63 ಹೊಸ ಅಧ್ಯಾಯಗಳು, ಟಿಪ್ಪಣಿ, ಪರೀಕ್ಷೆ ಮತ್ತು ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್‌ಗಳೊಂದಿಗೆ. 12ನೇ ತರಗತಿಯೂ ಆರಂಭ: ಪೂರ್ಣ ಗಣಿತ ಮತ್ತು ಭೌತಶಾಸ್ತ್ರದ ಮೊದಲ ಎರಡು ಅಧ್ಯಾಯಗಳು."
 }
 }
