@@ -4,8 +4,8 @@
   <a href="https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/latest/download/MentorAi.apk"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white" height="48"></a>
 </p>
 <p align="center"><b><a href="https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/latest/download/MentorAi.apk">⬇ Download the APK</a></b></p>
-<p align="center"><b>Newest version: 2026.12.31.1013</b>, 31 December 2026</p>
-<p align="center"><sub>Android 8.0 or newer · 80 MB · works offline · updates itself</sub></p>
+<p align="center"><b>Newest version: 2026.12.31.1100</b>, 31 December 2026</p>
+<p align="center"><sub>Android 8.0 or newer · 81 MB · works offline · updates itself</sub></p>
 
 Mentor.ai is an offline study companion for Indian students, built for cheap Android phones and for students with disabilities. It needs no account and works without internet. The app is in English, Hindi, Punjabi and Kannada. It has 808 chapters:
 
@@ -17,7 +17,7 @@ Mentor.ai is an offline study companion for Indian students, built for cheap And
 - **Class 11:** Maths (14), English (22), Politics (18), Biology (19), Accountancy (9), Business (11), Sociology (10), Geography (20), Economics (13), Physics (14), Chemistry (9), Psychology (8), History (7)
 - **Class 12:** Maths (13), English (22), Economics (14), Sociology (10), Politics (15), Business (12), Chemistry (10), History (12), Psychology (7), Physics (14), Geography (17), Accountancy (10), Biology (13)
 
-Lessons are in English and Hindi. Some are also in other languages: Kannada (384), Punjabi (384).
+Lessons are in English and Hindi. Some are also in other languages: Kannada (397), Punjabi (397).
 
 ## What it does
 

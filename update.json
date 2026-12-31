@@ -1,15 +1,15 @@
 {
-  "versionCode": 524443,
-  "versionName": "2026.12.31.1013",
+  "versionCode": 524490,
+  "versionName": "2026.12.31.1100",
   "released": "2026-12-31",
-  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.31.1013/MentorAi.apk",
-  "size": 80476680,
-  "sha256": "83f2b65fbefc19101938b5606a2ab0e9e4b454f0054e66a4cce0a00d37503726",
+  "apk": "https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/download/v2026.12.31.1100/MentorAi.apk",
+  "size": 80758590,
+  "sha256": "131eb9bbdf326c1219c1ac4ab358fb5438bea9578698ff189e4b7c4a8efc2f7c",
   "minSdk": 26,
   "notes": {
-    "en": "Class 12 History is much fuller: all 12 chapters are rewritten, from Harappan bricks to the Constitution, with more steps, examples and help with sources, in English, Hindi, Punjabi and Kannada.",
-    "hi": "कक्षा 12 का इतिहास अब कहीं अधिक भरा-पूरा है: हड़प्पा की ईंटों से संविधान तक सभी 12 अध्याय फिर से लिखे गए, अधिक चरणों, उदाहरणों और स्रोत पढ़ने की मदद के साथ, अंग्रेज़ी, हिंदी, पंजाबी और कन्नड़ में।",
-    "pa": "ਜਮਾਤ 12 ਦਾ ਇਤਿਹਾਸ ਹੁਣ ਕਿਤੇ ਵੱਧ ਭਰਪੂਰ ਹੈ: ਹੜੱਪਾ ਦੀਆਂ ਇੱਟਾਂ ਤੋਂ ਸੰਵਿਧਾਨ ਤੱਕ ਸਾਰੇ 12 ਪਾਠ ਮੁੜ ਲਿਖੇ ਗਏ, ਵੱਧ ਕਦਮਾਂ, ਉਦਾਹਰਨਾਂ ਅਤੇ ਸਰੋਤ ਪੜ੍ਹਨ ਦੀ ਮਦਦ ਨਾਲ, ਅੰਗਰੇਜ਼ੀ, ਹਿੰਦੀ, ਪੰਜਾਬੀ ਅਤੇ ਕੰਨੜ ਵਿੱਚ।",
-    "kn": "12ನೇ ತರಗತಿಯ ಇತಿಹಾಸ ಈಗ ಹೆಚ್ಚು ಸಮೃದ್ಧ: ಹರಪ್ಪಾ ಇಟ್ಟಿಗೆಯಿಂದ ಸಂವಿಧಾನದವರೆಗೆ ಎಲ್ಲ 12 ಅಧ್ಯಾಯಗಳನ್ನು ಮತ್ತೆ ಬರೆಯಲಾಗಿದೆ, ಹೆಚ್ಚು ಹಂತ, ಉದಾಹರಣೆ, ಆಧಾರ ಓದಲು ನೆರವಿನೊಂದಿಗೆ, ಇಂಗ್ಲಿಷ್, ಹಿಂದಿ, ಪಂಜಾಬಿ ಮತ್ತು ಕನ್ನಡದಲ್ಲಿ."
+    "en": "Class 12 Biology is much fuller: all 13 chapters are rewritten, from the parts of a flower to saving wildlife, with more notes, worked steps and everyday examples, in English, Hindi, Punjabi and Kannada.",
+    "hi": "कक्षा 12 का जीव विज्ञान अब कहीं अधिक भरा-पूरा है: फूल के भागों से वन्यजीव बचाने तक सभी 13 अध्याय फिर से लिखे गए, अधिक नोट्स, हल किए चरणों और रोज़ के उदाहरणों के साथ, अंग्रेज़ी, हिंदी, पंजाबी और कन्नड़ में।",
+    "pa": "ਜਮਾਤ 12 ਦਾ ਜੀਵ ਵਿਗਿਆਨ ਹੁਣ ਕਿਤੇ ਵੱਧ ਭਰਪੂਰ ਹੈ: ਫੁੱਲ ਦੇ ਹਿੱਸਿਆਂ ਤੋਂ ਜੰਗਲੀ ਜੀਵ ਬਚਾਉਣ ਤੱਕ ਸਾਰੇ 13 ਪਾਠ ਮੁੜ ਲਿਖੇ ਗਏ, ਵੱਧ ਨੋਟਸ, ਹੱਲ ਕੀਤੇ ਕਦਮਾਂ ਅਤੇ ਰੋਜ਼ ਦੀਆਂ ਉਦਾਹਰਨਾਂ ਨਾਲ, ਅੰਗਰੇਜ਼ੀ, ਹਿੰਦੀ, ਪੰਜਾਬੀ ਅਤੇ ਕੰਨੜ ਵਿੱਚ।",
+    "kn": "12ನೇ ತರಗತಿಯ ಜೀವಶಾಸ್ತ್ರ ಈಗ ಹೆಚ್ಚು ಸಮೃದ್ಧ: ಹೂವಿನ ಭಾಗಗಳಿಂದ ವನ್ಯಜೀವಿ ಉಳಿಸುವವರೆಗೆ ಎಲ್ಲ 13 ಅಧ್ಯಾಯಗಳನ್ನು ಮತ್ತೆ ಬರೆಯಲಾಗಿದೆ, ಹೆಚ್ಚು ಟಿಪ್ಪಣಿ, ಬಿಡಿಸಿದ ಹಂತ, ದಿನನಿತ್ಯದ ಉದಾಹರಣೆಗಳೊಂದಿಗೆ, ಇಂಗ್ಲಿಷ್, ಹಿಂದಿ, ಪಂಜಾಬಿ ಮತ್ತು ಕನ್ನಡದಲ್ಲಿ."
 }
 }
