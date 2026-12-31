@@ -7,8 +7,8 @@
    "native": "ಕನ್ನಡ",
    "version": 16,
    "chapters": 348,
-   "size": 2133056,
-   "sha256": "17b1a2a5d1a8beac0b3283381d1b165d42e3ce94c2c07f0466c67bd300c7b221",
+   "size": 2143825,
+   "sha256": "62debbe4f1342a024be0b7fd2d216dacb02140cfd4a1e0b896cc00a38e773f6a",
    "file": "kn.zip"
   },
   {
@@ -18,8 +18,8 @@
    "native": "ਪੰਜਾਬੀ",
    "version": 16,
    "chapters": 348,
-   "size": 2149384,
-   "sha256": "23f03203f17cf7a9df8c0309fb531f285e6bddef1059afdacacf3ebde553b5aa",
+   "size": 2160247,
+   "sha256": "92b93a75b7274e7047ee5c8668c17b94b531bb828f39e4e1062623d9dc3005c0",
    "file": "pa.zip"
   }
  ]
