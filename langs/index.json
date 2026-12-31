@@ -2,24 +2,62 @@
  "packs": [
   {
    "format": 1,
+   "lang": "hi",
+   "name": "Hindi",
+   "native": "हिन्दी",
+   "version": 1,
+   "content": "428dd857b8ee0c38",
+   "chapters": 515,
+   "size": 3080362,
+   "sha256": "b0a8b3c6b0756932275df4458ac5614a024798cdc9be5352f7d2c99734a58310",
+   "file": "hi.zip"
+  },
+  {
+   "format": 1,
    "lang": "kn",
    "name": "Kannada",
    "native": "ಕನ್ನಡ",
-   "version": 20,
+   "version": 21,
+   "content": "d6fc08d75cf09f7b",
    "chapters": 397,
-   "size": 2523488,
-   "sha256": "3f7e2083ec1b3e70c2ee9b388f532351c7dbee4930b2bb3d9445297a3ee0f8b1",
+   "size": 2524074,
+   "sha256": "afea6da6c9c865be6d7dab7ee113721a9cf6423d4e037205203130ed97206283",
    "file": "kn.zip"
+  },
+  {
+   "format": 1,
+   "lang": "ml",
+   "name": "Malayalam",
+   "native": "മലയാളം",
+   "version": 1,
+   "content": "d75328124dfecf0c",
+   "chapters": 4,
+   "size": 79840,
+   "sha256": "c1dd122af572411cb6704a0bc43a5d5c06d05eeee461b4056c51fe9012e91d67",
+   "file": "ml.zip"
+  },
+  {
+   "format": 1,
+   "lang": "mr",
+   "name": "Marathi",
+   "native": "मराठी",
+   "version": 1,
+   "content": "2771a013d3ab0911",
+   "chapters": 4,
+   "size": 77345,
+   "sha256": "7cab3582d7888d7f343e6edba769db56f7bf32aa09483afc1804764aeb0fab43",
+   "file": "mr.zip"
   },
   {
    "format": 1,
    "lang": "pa",
    "name": "Punjabi",
    "native": "ਪੰਜਾਬੀ",
-   "version": 20,
+   "version": 21,
+   "content": "f90d4f01311e3016",
    "chapters": 397,
-   "size": 2548365,
-   "sha256": "4beaa9fb5da3e440d4065dec9d14bd63056366343fbe7cb24339eb44d038c167",
+   "size": 2549001,
+   "sha256": "dd95137f8c9e0be475f9bd5470183a8160e0a57e9aae20eef51211264282ea88",
    "file": "pa.zip"
   }
  ]
