@@ -4,7 +4,7 @@
   <a href="https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/latest/download/MentorAi.apk"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white" height="48"></a>
 </p>
 <p align="center"><b><a href="https://github.com/prox-babu-tiet/Mentor.Ai-apk-updates/releases/latest/download/MentorAi.apk">⬇ Download the APK</a></b></p>
-<p align="center"><b>Newest version: 2027.01.01.1528</b>, 1 January 2027</p>
+<p align="center"><b>Newest version: 2027.01.01.1739</b>, 1 January 2027</p>
 <p align="center"><sub>Android 8.0 or newer · 77 MB · works offline · updates itself</sub></p>
 
 Mentor.ai is an offline study companion for Indian students, built for cheap Android phones and for students with disabilities. It needs no account and works without internet. The app is in English, Hindi, Punjabi, Kannada, Marathi and Malayalam. It has 808 chapters:

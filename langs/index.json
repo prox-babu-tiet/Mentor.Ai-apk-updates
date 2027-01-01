@@ -17,11 +17,11 @@
    "lang": "kn",
    "name": "Kannada",
    "native": "ಕನ್ನಡ",
-   "version": 23,
-   "content": "36a6fa782122707a",
+   "version": 24,
+   "content": "2b6cd6ebebdc77d9",
    "chapters": 397,
-   "size": 2525124,
-   "sha256": "420a6f7f990cc666617f55fb18328d18aa0ab21ca4ec72928d61a1ffba2d2e0f",
+   "size": 2525192,
+   "sha256": "101ebc0be652f5bd533207990a34cffe763cf6187e93df57b42301936618df79",
    "file": "kn.zip"
   },
   {
@@ -29,11 +29,11 @@
    "lang": "ml",
    "name": "Malayalam",
    "native": "മലയാളം",
-   "version": 4,
-   "content": "2aca9639ab50ec64",
+   "version": 5,
+   "content": "9d65ffe76b905c72",
    "chapters": 21,
-   "size": 216674,
-   "sha256": "533071dfb4a3824abcea5d097d47a44105f3bb4fb38f4c82cc21f7c110a45033",
+   "size": 216742,
+   "sha256": "c687e2e04347b90e32da59e3cc55baf3d965e5fc36e533136932f4a5c0cfb6e7",
    "file": "ml.zip"
   },
   {
@@ -41,11 +41,11 @@
    "lang": "mr",
    "name": "Marathi",
    "native": "मराठी",
-   "version": 4,
-   "content": "0773ec8f42e0b0c9",
+   "version": 5,
+   "content": "44bf6b7cd88fdf81",
    "chapters": 21,
-   "size": 209655,
-   "sha256": "e6db3088233673a0da448feac4992ab4a7e37318f8a063adf20610067a895982",
+   "size": 209731,
+   "sha256": "4eaec98f3490903774efc645104de30a28f723596498f7186004df47c26f74d1",
    "file": "mr.zip"
   },
   {
@@ -53,11 +53,11 @@
    "lang": "pa",
    "name": "Punjabi",
    "native": "ਪੰਜਾਬੀ",
-   "version": 23,
-   "content": "87ae9702f0767e8f",
+   "version": 24,
+   "content": "bafd6da9ee55136a",
    "chapters": 397,
-   "size": 2549980,
-   "sha256": "1cff9d4fbb33fb403200801b33eb3339f7e487642ad73cb4c34448118d44c093",
+   "size": 2550061,
+   "sha256": "3839edf34a35c7ea4612a487c2d1bb19ff5e4282900f41ff00f0a8e940adbce0",
    "file": "pa.zip"
   }
  ]
